@@ -1,0 +1,95 @@
+{"id": "s001", "text": "联系电话：13800138000", "entities": [{"type": "phone", "value": "13800138000"}], "tags": ["phone"]}
+{"id": "s002", "text": "手机 138-0013-8000，请查收", "entities": [{"type": "phone", "value": "13800138000"}], "tags": ["phone", "edge:hyphen"]}
+{"id": "s003", "text": "备用号码 138 0013 8000", "entities": [{"type": "phone", "value": "13800138000"}], "tags": ["phone", "edge:spaces"]}
+{"id": "s004", "text": "国际格式 +86 13900001111 可联系", "entities": [{"type": "phone", "value": "13900001111"}], "tags": ["phone", "edge:+86"]}
+{"id": "s005", "text": "+86-137-0000-1234 是调度电话", "entities": [{"type": "phone", "value": "13700001234"}], "tags": ["phone", "edge:+86"]}
+{"id": "s006", "text": "手机号138 0013 8000请勿外传", "entities": [{"type": "phone", "value": "13800138000"}], "tags": ["phone", "edge:spaces"]}
+{"id": "s007", "text": "两个号码：13800138000、15912345678", "entities": [{"type": "phone", "value": "13800138000"}, {"type": "phone", "value": "15912345678"}], "tags": ["phone", "multi"]}
+{"id": "s008", "text": "联系电话：13800138000，地址：西安市雁塔区长安中路123号", "entities": [{"type": "phone", "value": "13800138000"}, {"type": "address", "value": "西安市雁塔区长安中路123号"}], "tags": ["phone", "address"]}
+{"id": "s009", "text": "订单号 20231218001，联系电话 18612345678", "entities": [{"type": "phone", "value": "18612345678"}], "tags": ["phone", "mixed"]}
+{"id": "s010", "text": "号码 1380013800（只有10位）不是手机号", "entities": [], "tags": ["negative", "phone"]}
+{"id": "s011", "text": "编号 1380013800012 超过11位", "entities": [], "tags": ["negative", "phone"]}
+{"id": "s012", "text": "座机 010-88886666 转 801", "entities": [], "tags": ["negative", "phone"]}
+{"id": "s013", "text": "手机：147 0000 9999", "entities": [{"type": "phone", "value": "14700009999"}], "tags": ["phone", "edge:spaces"]}
+{"id": "s014", "text": "手机：166-1234-5678", "entities": [{"type": "phone", "value": "16612345678"}], "tags": ["phone", "edge:hyphen"]}
+{"id": "s015", "text": "手机：19912345678", "entities": [{"type": "phone", "value": "19912345678"}], "tags": ["phone"]}
+{"id": "s016", "text": "身份证号：110105199003071239，请核验", "entities": [{"type": "idcard", "value": "110105199003071239"}], "tags": ["idcard"]}
+{"id": "s017", "text": "身份证 35020319991010007X（X 结尾）", "entities": [{"type": "idcard", "value": "35020319991010007X"}], "tags": ["idcard", "edge:X"]}
+{"id": "s018", "text": "身份证号码 440305199511200022，手机 13912345678", "entities": [{"type": "idcard", "value": "440305199511200022"}, {"type": "phone", "value": "13912345678"}], "tags": ["idcard", "phone"]}
+{"id": "s019", "text": "请携带身份证原件 320102199407180511 到站", "entities": [{"type": "idcard", "value": "320102199407180511"}], "tags": ["idcard"]}
+{"id": "s020", "text": "身份证号 110105199003071234（校验位错误）", "entities": [], "tags": ["negative", "idcard"]}
+{"id": "s021", "text": "身份证号 110105199013071234（月份13非法）", "entities": [], "tags": ["negative", "idcard"]}
+{"id": "s022", "text": "身份证号 35020319991010007x（小写 x）", "entities": [{"type": "idcard", "value": "35020319991010007X"}], "tags": ["idcard", "edge:lowercase"]}
+{"id": "s023", "text": "两个身份证：510107199209090037、420106199602290045", "entities": [{"type": "idcard", "value": "510107199209090037"}, {"type": "idcard", "value": "420106199602290045"}], "tags": ["idcard", "multi"]}
+{"id": "s024", "text": "身份证号370102199312310052请勿转发", "entities": [{"type": "idcard", "value": "370102199312310052"}], "tags": ["idcard"]}
+{"id": "s025", "text": "姓名：王伟，手机：13900001111", "entities": [{"type": "name", "value": "王伟"}, {"type": "phone", "value": "13900001111"}], "tags": ["name", "phone"]}
+{"id": "s026", "text": "我叫王小明，手机 13800138000", "entities": [{"type": "name", "value": "王小明"}, {"type": "phone", "value": "13800138000"}], "tags": ["name", "phone"]}
+{"id": "s027", "text": "王先生和李女士明天到站", "entities": [{"type": "name", "value": "王先生"}, {"type": "name", "value": "李女士"}], "tags": ["name", "edge:title"]}
+{"id": "s028", "text": "联系人：陈师傅，电话 13612345678", "entities": [{"type": "name", "value": "陈师傅"}, {"type": "phone", "value": "13612345678"}], "tags": ["name", "edge:title"]}
+{"id": "s029", "text": "欧阳娜娜的入职材料已收", "entities": [{"type": "name", "value": "欧阳娜娜"}], "tags": ["name", "edge:compound"]}
+{"id": "s030", "text": "申请人：司马明", "entities": [{"type": "name", "value": "司马明"}], "tags": ["name", "edge:compound"]}
+{"id": "s031", "text": "骑手 王小明 已到站", "entities": [{"type": "name", "value": "王小明"}], "tags": ["name"]}
+{"id": "s032", "text": "张三、李四、王五都来了", "entities": [{"type": "name", "value": "张三"}, {"type": "name", "value": "李四"}, {"type": "name", "value": "王五"}], "tags": ["name", "edge:two-char"]}
+{"id": "s033", "text": "老王和小李今天都出勤了", "entities": [{"type": "name", "value": "老王"}, {"type": "name", "value": "小李"}], "tags": ["name", "edge:lao-xiao"]}
+{"id": "s034", "text": "姓名：上官婉，岗位：骑手", "entities": [{"type": "name", "value": "上官婉"}], "tags": ["name", "edge:compound"]}
+{"id": "s035", "text": "我是刘洋，新来的", "entities": [{"type": "name", "value": "刘洋"}], "tags": ["name"]}
+{"id": "s036", "text": "客户赵敏要求改约", "entities": [{"type": "name", "value": "赵敏"}], "tags": ["name"]}
+{"id": "s037", "text": "姓名：John Smith，手机：13700001234", "entities": [{"type": "name", "value": "John Smith"}, {"type": "phone", "value": "13700001234"}], "tags": ["name", "edge:foreign"]}
+{"id": "s038", "text": "Patrick O'Brien 联系电话 13700001234", "entities": [{"type": "name", "value": "Patrick O'Brien"}, {"type": "phone", "value": "13700001234"}], "tags": ["name", "edge:foreign"]}
+{"id": "s039", "text": "Ana Maria Lopez 来自 Madrid", "entities": [{"type": "name", "value": "Ana Maria Lopez"}], "tags": ["name", "edge:foreign"]}
+{"id": "s040", "text": "收件人：张伟", "entities": [{"type": "name", "value": "张伟"}], "tags": ["name"]}
+{"id": "s041", "text": "姓名 李静", "entities": [{"type": "name", "value": "李静"}], "tags": ["name"]}
+{"id": "s042", "text": "负责人：诸葛明", "entities": [{"type": "name", "value": "诸葛明"}], "tags": ["name", "edge:compound"]}
+{"id": "s043", "text": "本人周强，申请撤回同意", "entities": [{"type": "name", "value": "周强"}], "tags": ["name"]}
+{"id": "s044", "text": "姓名：王伟，身份证：610113198808080064", "entities": [{"type": "name", "value": "王伟"}, {"type": "idcard", "value": "610113198808080064"}], "tags": ["name", "idcard"]}
+{"id": "s045", "text": "小王，你明天来", "entities": [{"type": "name", "value": "小王"}], "tags": ["name", "edge:lao-xiao"]}
+{"id": "s046", "text": "地址：上海市浦东新区张江路88号3栋502室", "entities": [{"type": "address", "value": "上海市浦东新区张江路88号3栋502室"}], "tags": ["address"]}
+{"id": "s047", "text": "他住在北京市朝阳区建国路88号SOHO现代城2号楼1201室", "entities": [{"type": "address", "value": "北京市朝阳区建国路88号SOHO现代城2号楼1201室"}], "tags": ["address", "edge:mixed-text"]}
+{"id": "s048", "text": "地址是江苏省南京市鼓楼区中山北路100号", "entities": [{"type": "address", "value": "江苏省南京市鼓楼区中山北路100号"}], "tags": ["address"]}
+{"id": "s049", "text": "面试地点在浦东新区张江路88号，请带身份证", "entities": [{"type": "address", "value": "浦东新区张江路88号"}], "tags": ["address", "edge:mixed-text"]}
+{"id": "s050", "text": "家住张江镇环东村3组12号", "entities": [{"type": "address", "value": "张江镇环东村3组12号"}], "tags": ["address", "edge:village"]}
+{"id": "s051", "text": "地址：浙江省杭州市西湖区文三路100号2单元301室", "entities": [{"type": "address", "value": "浙江省杭州市西湖区文三路100号2单元301室"}], "tags": ["address"]}
+{"id": "s052", "text": "送餐到天河区体育西路101号", "entities": [{"type": "address", "value": "天河区体育西路101号"}], "tags": ["address"]}
+{"id": "s053", "text": "住在西湖区文一西路969号阿里巴巴园区", "entities": [{"type": "address", "value": "西湖区文一西路969号"}], "tags": ["address", "edge:mixed-text"]}
+{"id": "s054", "text": "客户地址：苏州工业园区星湖街328号", "entities": [{"type": "address", "value": "星湖街328号"}], "tags": ["address", "edge:mixed-text"]}
+{"id": "s055", "text": "新地址在滨海新区泰达大街10号", "entities": [{"type": "address", "value": "滨海新区泰达大街10号"}], "tags": ["address"]}
+{"id": "s056", "text": "地址：广东省广州市天河区体育西路101号，联系人：陈先生", "entities": [{"type": "address", "value": "广东省广州市天河区体育西路101号"}, {"type": "name", "value": "陈先生"}], "tags": ["address", "name"]}
+{"id": "s057", "text": "他在张江路等", "entities": [{"type": "address", "value": "张江路"}], "tags": ["address", "edge:road-only"]}
+{"id": "s058", "text": "联系电话 13800138000，地址：西安市雁塔区长安中路123号", "entities": [{"type": "phone", "value": "13800138000"}, {"type": "address", "value": "西安市雁塔区长安中路123号"}], "tags": ["phone", "address"]}
+{"id": "s059", "text": "她在成都高新区天府大道北段1700号", "entities": [{"type": "address", "value": "成都高新区天府大道北段1700号"}], "tags": ["address"]}
+{"id": "s060", "text": "地址：山东省济南市历下区经十路12345号", "entities": [{"type": "address", "value": "山东省济南市历下区经十路12345号"}], "tags": ["address"]}
+{"id": "s061", "text": "请到南京市秦淮区中山南路1号集合", "entities": [{"type": "address", "value": "南京市秦淮区中山南路1号"}], "tags": ["address"]}
+{"id": "s062", "text": "我家在幸福里社区", "entities": [{"type": "address", "value": "幸福里社区"}], "tags": ["address", "edge:village"]}
+{"id": "s063", "text": "定位显示在滨江路88号附近", "entities": [{"type": "address", "value": "滨江路88号"}], "tags": ["address"]}
+{"id": "s064", "text": "地址：上海市黄浦区南京东路100号", "entities": [{"type": "address", "value": "上海市黄浦区南京东路100号"}], "tags": ["address"]}
+{"id": "s065", "text": "登记住址为湖北省武汉市洪山区珞喻路1037号", "entities": [{"type": "address", "value": "湖北省武汉市洪山区珞喻路1037号"}], "tags": ["address"]}
+{"id": "s066", "text": "他住在和平路88号，过马路小心", "entities": [{"type": "address", "value": "和平路88号"}], "tags": ["address", "edge:mixed-text"]}
+{"id": "s067", "text": "我叫王小明，手机13800138000，身份证120101198706150090，住在上海市浦东新区张江路88号3栋502室", "entities": [{"type": "name", "value": "王小明"}, {"type": "phone", "value": "13800138000"}, {"type": "idcard", "value": "120101198706150090"}, {"type": "address", "value": "上海市浦东新区张江路88号3栋502室"}], "tags": ["multi"]}
+{"id": "s068", "text": "姓名：李娜，电话 138-0013-8000，地址：北京市海淀区中关村大街1号", "entities": [{"type": "name", "value": "李娜"}, {"type": "phone", "value": "13800138000"}, {"type": "address", "value": "北京市海淀区中关村大街1号"}], "tags": ["multi", "edge:hyphen"]}
+{"id": "s069", "text": "客户 John Smith 电话 +86 139 0000 1111，地址：深圳市南山区科技园科苑路15号", "entities": [{"type": "name", "value": "John Smith"}, {"type": "phone", "value": "13900001111"}, {"type": "address", "value": "深圳市南山区科技园科苑路15号"}], "tags": ["multi", "edge:foreign"]}
+{"id": "s070", "text": "欧阳娜娜，身份证 500103199205200107，手机 15012345678", "entities": [{"type": "name", "value": "欧阳娜娜"}, {"type": "idcard", "value": "500103199205200107"}, {"type": "phone", "value": "15012345678"}], "tags": ["multi"]}
+{"id": "s071", "text": "地址：广州市越秀区中山五路1号，收件人：王先生，电话 020-83336666", "entities": [{"type": "address", "value": "广州市越秀区中山五路1号"}, {"type": "name", "value": "王先生"}], "tags": ["multi"]}
+{"id": "s072", "text": "姓名：赵敏 手机：188 0000 8888 地址：成都市武侯区人民南路四段1号", "entities": [{"type": "name", "value": "赵敏"}, {"type": "phone", "value": "18800008888"}, {"type": "address", "value": "成都市武侯区人民南路四段1号"}], "tags": ["multi", "edge:spaces"]}
+{"id": "s073", "text": "订单号 20231218001，金额 5000 元", "entities": [], "tags": ["negative"]}
+{"id": "s074", "text": "高薪岗位，白天上班，时间自由", "entities": [], "tags": ["negative"]}
+{"id": "s075", "text": "园区附近有公交站，交通方便", "entities": [], "tags": ["negative"]}
+{"id": "s076", "text": "今天跑了 12 单，收入 360 元", "entities": [], "tags": ["negative"]}
+{"id": "s077", "text": "骑手需自备电动车，熟悉周边路线", "entities": [], "tags": ["negative"]}
+{"id": "s078", "text": "我在工业园区上班", "entities": [], "tags": ["negative"]}
+{"id": "s079", "text": "逛大街的人很多", "entities": [], "tags": ["negative"]}
+{"id": "s080", "text": "新小区环境不错", "entities": [], "tags": ["negative"]}
+{"id": "s081", "text": "他在高新区上班，住在老小区", "entities": [], "tags": ["negative"]}
+{"id": "s082", "text": "面试需要带身份证原件和健康证", "entities": [], "tags": ["negative"]}
+{"id": "s083", "text": "电话沟通后确认明天上岗", "entities": [], "tags": ["negative"]}
+{"id": "s084", "text": "月休四天，综合薪资 8000-12000", "entities": [], "tags": ["negative"]}
+{"id": "s085", "text": "系统编号 SN-2023-0001，批次 45", "entities": [], "tags": ["negative"]}
+{"id": "s086", "text": "骑手准时率 98%，好评率 99%", "entities": [], "tags": ["negative"]}
+{"id": "s087", "text": "请阅读并同意《用户协议》与《隐私政策》", "entities": [], "tags": ["negative"]}
+{"id": "s088", "text": "站点地址在商圈附近，单量充足", "entities": [], "tags": ["negative"]}
+{"id": "s089", "text": "2024年1月1日开始执行新规", "entities": [], "tags": ["negative"]}
+{"id": "s090", "text": "账号状态正常，无异常记录", "entities": [], "tags": ["negative"]}
+{"id": "s091", "text": "老黄历上说今天宜出行", "entities": [], "tags": ["negative"]}
+{"id": "s092", "text": "小高峰时段注意安全", "entities": [], "tags": ["negative"]}
+{"id": "s093", "text": "小区门口有便利店，走路上班五分钟", "entities": [], "tags": ["negative"]}
+{"id": "s094", "text": "站点编号 012，城市代码 310100", "entities": [], "tags": ["negative"]}
+{"id": "s095", "text": "时间 14:30 集合，地点另行通知", "entities": [], "tags": ["negative"]}
