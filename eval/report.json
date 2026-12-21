@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-21T07:03:46Z",
+  "samples": 95,
+  "negatives": 28,
+  "types": {
+    "phone": {
+      "gold": 25,
+      "tp": 25,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "fp_rate": 0.0,
+      "threshold_recall": 1.0,
+      "pass": true
+    },
+    "idcard": {
+      "gold": 11,
+      "tp": 11,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "fp_rate": 0.0,
+      "threshold_recall": 1.0,
+      "pass": true
+    },
+    "name": {
+      "gold": 32,
+      "tp": 32,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "fp_rate": 0.0,
+      "threshold_recall": 0.95,
+      "pass": true
+    },
+    "address": {
+      "gold": 27,
+      "tp": 27,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "fp_rate": 0.0,
+      "threshold_recall": 0.95,
+      "pass": true
+    }
+  },
+  "missed": [],
+  "spurious": [],
+  "negatives_false_positive_spans": 0,
+  "overall": {
+    "gold": 95,
+    "tp": 95,
+    "fp": 0,
+    "recall": 1.0,
+    "fp_rate": 0.0
+  },
+  "pass": true
+}
