@@ -126,3 +126,11 @@ detokenize as auditor -> 403 `FORBIDDEN_ROLE`; as recruiter without reason -> 40
 - 未做依赖漏洞扫描（无 pip-audit/safety），`DEPENDENCIES.md` 只有版本与许可证，没有任何 CVE 结论。
 - 身份靠自报请求头 `X-Actor-Role` 等，没有 JWT 签名校验；无 TLS、无限流、无持久化（候选人与金库都在进程内存），审计日志落本地文件。
 - 姓名/地址检测为规则法，只覆盖大陆手机号、18 位身份证、中文姓名、中文地址；银行卡号、护照、邮箱、人脸等未覆盖。
+
+## AC1 加密保险箱（字段级 AES-256-GCM + 密钥轮换）
+
+`app/fieldvault.py`：`FieldVault(db_path, keys_dir)` —— 明文逐字段 AES-256-GCM 加密写入 SQLite（96-bit 随机 nonce，AAD = `token|type|key_version`），密文与密钥分文件存放；`FileKMS` 每版本一把 32 字节密钥（`key_<版本>.key` + `current`），`rotate()` 后新写入用新密钥、旧行保留 key_version 仍可解密。`VAULT_DB` 环境变量设了就走它，否则沿用内存 vault。
+
+```bash
+.venv/bin/python -m pytest -q          # 21 passed in 1.08s（含 tests/test_vault_crypto.py 3 条：密文落盘、轮换后旧数据可解、tokenize/detokenize 契约）
+```

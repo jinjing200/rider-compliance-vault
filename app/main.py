@@ -8,6 +8,7 @@ from pydantic import BaseModel
 from typing import Optional
 
 from . import agent, audit, pii, rbac, retention, vault
+from .fieldvault import FieldVault
 
 app = FastAPI(title="Rider Recruit Agent Demo", version="1.0.0")
 SESSIONS = {}
@@ -16,6 +17,8 @@ AUDIT = audit.AuditLog(os.path.join(DATA_DIR, "audit.jsonl"))
 DELETIONS_PATH = os.path.join(DATA_DIR, "deletions.jsonl")
 CLOCK = retention.Clock()
 STORE = retention.Store()
+# Optional encrypted, DB-backed field vault (AC1): set VAULT_DB to enable (SQLite + AES-256-GCM + KMS files)
+VAULT = FieldVault(os.environ["VAULT_DB"], os.environ.get("VAULT_KEYS", "keys")) if os.environ.get("VAULT_DB") else None
 
 
 class MessageIn(BaseModel):
@@ -87,13 +90,14 @@ def post_message(session_id: str, body: MessageIn):
 
 @app.post("/api/v1/vault/tokenize")
 def vault_tokenize(body: TokenizeIn):
-    return {"token": vault.tokenize(body.type, body.value)}
+    tok = VAULT.tokenize(body.type, body.value) if VAULT else vault.tokenize(body.type, body.value)
+    return {"token": tok}
 
 
 @app.get("/api/v1/vault/tokens")
 def vault_tokens():
     """List placeholders only; never returns plaintext."""
-    return {"tokens": vault.tokens()}
+    return {"tokens": VAULT.tokens() if VAULT else vault.tokens()}
 
 
 @app.post("/api/v1/vault/detokenize")
@@ -108,7 +112,7 @@ def vault_detokenize(body: DetokenizeIn, request: Request):
         AUDIT.append(actor, "detokenize_denied", body.token, "reason=missing_reason")
         return _err(400, "REASON_REQUIRED", "reason is required for detokenization")
     try:
-        value = vault.detokenize(body.token, body.reason)
+        value = VAULT.detokenize(body.token) if VAULT else vault.detokenize(body.token, body.reason)
     except KeyError:
         AUDIT.append(actor, "detokenize_failed", body.token, "unknown token")
         return _err(404, "TOKEN_NOT_FOUND", "unknown token")
